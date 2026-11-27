@@ -33,14 +33,20 @@ jobs:
         run: |
           if [ -n "$KEYSTORE_BASE64" ]; then
             echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
-            echo "KS_FILE=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
+          else
+            keytool -genkeypair -noprompt -keystore "$RUNNER_TEMP/release.jks" -storepass karimsat -keypass karimsat \
+              -alias karimsat -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=KARIM SAT, O=KARIM SAT, C=EG"
+            { echo "KS_PASSWORD=karimsat"; echo "KS_ALIAS=karimsat"; echo "KS_KEY_PASSWORD=karimsat"; } >> "$GITHUB_ENV"
           fi
+          echo "KS_FILE=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
       - name: Build APK
         env:
-          KS_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KS_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KS_KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: gradle --no-daemon assembleRelease
+          S_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          S_ALIAS: ${{ secrets.KEY_ALIAS }}
+          S_KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          if [ -n "$S_PASSWORD" ]; then export KS_PASSWORD="$S_PASSWORD" KS_ALIAS="$S_ALIAS" KS_KEY_PASSWORD="$S_KEY_PASSWORD"; fi
+          gradle --no-daemon assembleRelease
       - uses: actions/upload-artifact@v4
         with:
           name: KarimSat-IPTV-apk

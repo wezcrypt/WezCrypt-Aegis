@@ -15,6 +15,6 @@ The APK is built by GitHub Actions (`.github/workflows/karim-sat-apk.yml`) and u
 
 `app-universal-release.apk` runs on every device; the per‑ABI APKs are smaller.
 
-Without signing secrets the APK is signed with the CI debug key, which changes between runs (an
+Without signing secrets the APK is signed with a key generated during the CI run, which changes between runs (an
 update then needs uninstalling first). Add the repository secrets `KEYSTORE_BASE64`,
 `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD` for a stable release signature.
