@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KARIM SAT</string>
+    <string name="tagline">IPTV Player</string>
+    <string name="add_playlist">Add playlist</string>
+    <string name="saved_playlists">Saved playlists</string>
+    <string name="tab_xtream">Xtream Codes</string>
+    <string name="tab_m3u">M3U link</string>
+    <string name="hint_name">Playlist name (optional)</string>
+    <string name="hint_server">Server URL  e.g. http://host:port</string>
+    <string name="hint_user">Username</string>
+    <string name="hint_pass">Password</string>
+    <string name="hint_m3u">M3U URL (http://…/get.php?username=…)</string>
+    <string name="tip_paste">Tip: paste the full M3U / get.php link in the server field and the username and password are filled automatically.</string>
+    <string name="login">Login</string>
+    <string name="logging_in">Connecting…</string>
+    <string name="err_fields">Please fill server, username and password</string>
+    <string name="err_url">Invalid URL</string>
+    <string name="live_tv">Live TV</string>
+    <string name="movies">Movies</string>
+    <string name="series">Series</string>
+    <string name="playlists">Playlists</string>
+    <string name="settings">Settings</string>
+    <string name="refresh">Refresh</string>
+    <string name="all">All</string>
+    <string name="favorites">★ Favorites</string>
+    <string name="search">Search…</string>
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="empty">Nothing here</string>
+    <string name="fav_added">Added to favorites</string>
+    <string name="fav_removed">Removed from favorites</string>
+    <string name="delete">Delete</string>
+    <string name="delete_q">Delete this playlist?</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="expires">Expires: %1$s</string>
+    <string name="unlimited">Unlimited</string>
+    <string name="connections">Connections: %1$s / %2$s</string>
+    <string name="status">Status: %1$s</string>
+    <string name="season_n">Season %1$d</string>
+    <string name="episode_n">E%1$d · %2$s</string>
+    <string name="reconnecting">Reconnecting…</string>
+    <string name="play_error">Cannot play this stream (%1$s)</string>
+    <string name="now">Now: %1$s</string>
+    <string name="next">Next: %1$s</string>
+    <string name="resumed">Resumed</string>
+    <string name="live_format">Live stream format</string>
+    <string name="user_agent">User-Agent</string>
+    <string name="auto_login">Open last playlist automatically</string>
+    <string name="long_press_tip">Long-press an item to add it to favorites</string>
+    <string name="aspect">Aspect</string>
+</resources>

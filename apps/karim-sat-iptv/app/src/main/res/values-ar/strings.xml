@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">مشغل IPTV</string>
+    <string name="add_playlist">إضافة قائمة تشغيل</string>
+    <string name="saved_playlists">القوائم المحفوظة</string>
+    <string name="tab_xtream">Xtream Codes</string>
+    <string name="tab_m3u">رابط M3U</string>
+    <string name="hint_name">اسم القائمة (اختياري)</string>
+    <string name="hint_server">رابط السيرفر مثال http://host:port</string>
+    <string name="hint_user">اسم المستخدم</string>
+    <string name="hint_pass">كلمة المرور</string>
+    <string name="hint_m3u">رابط M3U (http://…/get.php?username=…)</string>
+    <string name="tip_paste">نصيحة: الصق رابط M3U / get.php كاملاً في خانة السيرفر وسيتم تعبئة اسم المستخدم وكلمة المرور تلقائياً.</string>
+    <string name="login">دخول</string>
+    <string name="logging_in">جاري الاتصال…</string>
+    <string name="err_fields">من فضلك أدخل السيرفر واسم المستخدم وكلمة المرور</string>
+    <string name="err_url">رابط غير صحيح</string>
+    <string name="live_tv">البث المباشر</string>
+    <string name="movies">الأفلام</string>
+    <string name="series">المسلسلات</string>
+    <string name="playlists">القوائم</string>
+    <string name="settings">الإعدادات</string>
+    <string name="refresh">تحديث</string>
+    <string name="all">الكل</string>
+    <string name="favorites">★ المفضلة</string>
+    <string name="search">بحث…</string>
+    <string name="loading">جاري التحميل…</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="empty">لا يوجد محتوى</string>
+    <string name="fav_added">تمت الإضافة للمفضلة</string>
+    <string name="fav_removed">تمت الإزالة من المفضلة</string>
+    <string name="delete">حذف</string>
+    <string name="delete_q">حذف هذه القائمة؟</string>
+    <string name="cancel">إلغاء</string>
+    <string name="ok">موافق</string>
+    <string name="expires">ينتهي في: %1$s</string>
+    <string name="unlimited">غير محدود</string>
+    <string name="connections">الاتصالات: %1$s / %2$s</string>
+    <string name="status">الحالة: %1$s</string>
+    <string name="season_n">الموسم %1$d</string>
+    <string name="episode_n">ح%1$d · %2$s</string>
+    <string name="reconnecting">جاري إعادة الاتصال…</string>
+    <string name="play_error">تعذر تشغيل القناة (%1$s)</string>
+    <string name="now">الآن: %1$s</string>
+    <string name="next">التالي: %1$s</string>
+    <string name="resumed">تم الاستكمال من آخر نقطة</string>
+    <string name="live_format">صيغة البث المباشر</string>
+    <string name="user_agent">User-Agent</string>
+    <string name="auto_login">فتح آخر قائمة تلقائياً</string>
+    <string name="long_press_tip">اضغط مطولاً على أي عنصر لإضافته للمفضلة</string>
+    <string name="aspect">أبعاد الشاشة</string>
+</resources>

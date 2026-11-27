@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="cell_live">150dp</dimen>
+    <dimen name="cell_poster">150dp</dimen>
+    <dimen name="side_width">280dp</dimen>
+    <dimen name="tile_icon">72dp</dimen>
+</resources>

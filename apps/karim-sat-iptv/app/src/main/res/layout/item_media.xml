@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5dp"
+    android:background="@drawable/bg_card" android:focusable="true" android:clickable="true"
+    android:orientation="vertical" android:padding="6dp">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/img" android:layout_width="match_parent" android:layout_height="100dp" android:scaleType="fitCenter" android:contentDescription="@null"/>
+        <TextView android:id="@+id/fav" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="top|end" android:text="★" android:textColor="@color/gold" android:textSize="18sp" android:visibility="gone"/>
+    </FrameLayout>
+    <TextView android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+        android:gravity="center" android:maxLines="2" android:ellipsize="end" android:textColor="@color/text" android:textSize="13sp"/>
+</LinearLayout>

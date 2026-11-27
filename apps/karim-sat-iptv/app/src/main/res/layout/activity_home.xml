@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <ImageView android:layout_width="64dp" android:layout_height="64dp" android:src="@drawable/logo" android:background="@drawable/bg_card" android:padding="4dp" android:scaleType="fitCenter" android:contentDescription="@string/app_name"/>
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="14dp">
+                <TextView android:id="@+id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="22sp" android:textStyle="bold" android:textColor="@color/text"/>
+                <TextView android:id="@+id/account" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="@color/text_dim"/>
+            </LinearLayout>
+            <TextClock android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" android:textColor="@color/text"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/tiles" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="24dp">
+            <LinearLayout android:id="@+id/tileLive" style="@style/Tile">
+                <ImageView android:layout_width="@dimen/tile_icon" android:layout_height="@dimen/tile_icon" android:src="@drawable/ic_live" android:contentDescription="@null"/>
+                <TextView style="@style/TileText" android:text="@string/live_tv"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/tileMovies" style="@style/Tile">
+                <ImageView android:layout_width="@dimen/tile_icon" android:layout_height="@dimen/tile_icon" android:src="@drawable/ic_movie" android:contentDescription="@null"/>
+                <TextView style="@style/TileText" android:text="@string/movies"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/tileSeries" style="@style/Tile">
+                <ImageView android:layout_width="@dimen/tile_icon" android:layout_height="@dimen/tile_icon" android:src="@drawable/ic_series" android:contentDescription="@null"/>
+                <TextView style="@style/TileText" android:text="@string/series"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="20dp">
+            <TextView android:id="@+id/btnPlaylists" style="@style/Btn" android:layout_width="0dp" android:layout_weight="1" android:text="@string/playlists" android:clickable="true"/>
+            <TextView android:id="@+id/btnRefresh" style="@style/Btn" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="10dp" android:layout_marginEnd="10dp" android:text="@string/refresh" android:clickable="true"/>
+            <TextView android:id="@+id/btnSettings" style="@style/Btn" android:layout_width="0dp" android:layout_weight="1" android:text="@string/settings" android:clickable="true"/>
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="14dp" android:text="@string/long_press_tip" android:textColor="@color/text_dim" android:textSize="12sp"/>
+    </LinearLayout>
+</ScrollView>
